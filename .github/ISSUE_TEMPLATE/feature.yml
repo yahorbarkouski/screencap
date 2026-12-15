@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a way to improve Screencap.
+body:
+  - type: markdown
+    attributes:
+      value: Please use invented examples. This issue will be public.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Give an example of where you get stuck today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would you like Screencap to do?
+    validations:
+      required: true

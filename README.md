@@ -4,6 +4,21 @@ Screencap is a lightweight, macOS-native activity memory for you and your agents
 
 **[Download the latest release](../../releases/latest)** · macOS 26 on Apple Silicon
 
+## Quickstart
+
+To install Screencap 2.2.3, run this in Terminal on a Mac with Apple Silicon and macOS 26 or later.
+
+```bash
+curl -fL https://github.com/yahorbarkouski/screencap/releases/download/v2.2.3/Screencap-2.2.3.dmg -o ~/Downloads/Screencap-2.2.3.dmg &&
+  open ~/Downloads/Screencap-2.2.3.dmg
+```
+
+1. Drag Screencap to Applications, open it and follow the [permission prompts](#install). Choose **Later** when asked for an OpenRouter key to try local search.
+2. Type `Kyoto lanterns` in TextEdit. Right-click Screencap in the menu bar and choose **Capture now**.
+3. Press ⌥⌘S and type `lanterns`. Once text recognition finishes, the result shows your TextEdit window with the word highlighted.
+
+To let an assistant search your history, see [Agents](#agents).
+
 ![Screencap's window: the pointer runs along the Day page's strip, where each moment shows its screenshot, then opens Timeline, Threads and one thread's page](docs/readme/window.gif)
 
 ## Your day in 4 ways
@@ -123,7 +138,7 @@ Screenshots are 1024 px JPEGs of the screen you are working on. Of a page's addr
 
 **The app.** Releases are signed with a Developer ID, run under the hardened runtime with no exceptions to it, and are notarized by Apple. Their one entitlement lets Screencap send Apple events, which Resume uses to ask a browser for its tabs. Screencap has no analytics or crash reporting. Once a day it downloads its update feed from `github.com`; the request names Screencap's version and carries nothing else about you or your Mac. Otherwise it connects only to OpenRouter, your bucket and the sites whose icons it shows. The feed and every update are signed with the project's private key, and Screencap installs an update only when that signature checks out and the new app carries the same Developer ID signature as the running one.
 
-**Reporting a problem.** If you find a security issue, report it privately through the repository's Security tab (Report a vulnerability), so it can be fixed before it is public.
+**Reporting a problem.** [Report a vulnerability privately](https://github.com/yahorbarkouski/screencap/security/advisories/new). The [security policy](.github/SECURITY.md) explains what to include and how to keep your screen history out of the report.
 
 ## Install
 
@@ -166,6 +181,8 @@ scripts/build-app.sh    # builds and signs build/Screencap.app
 ```
 
 [docs/development.md](docs/development.md) covers the command-line modes, where data lives and how the code is organised. How to release it is in [RELEASING.md](RELEASING.md).
+
+See [Contributing](CONTRIBUTING.md) for the local build, test instructions and how to report a bug safely.
 
 ## License
 
