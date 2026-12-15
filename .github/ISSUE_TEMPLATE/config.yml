@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security or privacy vulnerability
+    url: https://github.com/yahorbarkouski/screencap/security/advisories/new
+    about: Report unexpected capture, data exposure or other security issues privately.

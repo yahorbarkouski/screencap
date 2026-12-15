@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: swift
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: npm
+    directories:
+      - /demo/resume
+      - /demo/canvas
+    schedule:
+      interval: weekly
+    groups:
+      remotion:
+        patterns:
+          - remotion
+          - "@remotion/*"
+      react:
+        patterns:
+          - react
+          - react-dom
+          - "@types/react"

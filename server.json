@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yahorbarkouski/screencap",
+  "title": "Screencap",
+  "description": "Search screen history and resume work with Screencap.app on macOS 26+ (Apple Silicon).",
+  "version": "2.2.3",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/yahorbarkouski/screencap"
+  },
+  "websiteUrl": "https://github.com/yahorbarkouski/screencap#agents",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yahorbarkouski/screencap/main/docs/readme/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/yahorbarkouski/screencap/releases/download/v2.2.3/Screencap-2.2.3.mcpb",
+      "fileSha256": "bb39d5185423b1994bf80943f6937a9faa5a736df42d1d021163ca6424fa3dff",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
