@@ -9,7 +9,7 @@ let package = Package(
     .executable(name: "screencap-ocr", targets: ["ScreencapOCR"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.10.0"),
+    .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.1"),
     .package(url: "https://github.com/sparkle-project/Sparkle.git", exact: "2.10.1"),
   ],
   targets: [
