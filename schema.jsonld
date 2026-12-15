@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+  "name": "Screencap",
+  "description": "Search your Mac’s screen history, group work into threads and give assistants read-only access through MCP.",
+  "url": "https://screencaping.com",
+  "codeRepository": "https://github.com/yahorbarkouski/screencap",
+  "downloadUrl": "https://github.com/yahorbarkouski/screencap/releases/latest",
+  "image": "https://raw.githubusercontent.com/yahorbarkouski/screencap/main/docs/readme/logo.png",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "macOS 26 or later",
+  "processorRequirements": "Apple Silicon",
+  "programmingLanguage": "Swift",
+  "license": "https://github.com/yahorbarkouski/screencap/blob/main/LICENSE"
+}

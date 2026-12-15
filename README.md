@@ -95,6 +95,8 @@ Agent access is off until you turn it on in Settings, under Agents. There you ch
 
 An agent sends what it reads to its own AI provider. [docs/agents.md](docs/agents.md) lists the tools and how to connect any other MCP client.
 
+For a client that accepts MCP bundles, install [Screencap.mcpb](https://github.com/yahorbarkouski/screencap/releases/download/v2.2.3/Screencap-2.2.3.mcpb) after placing Screencap in Applications. The bundle launches the same server and leaves your access settings alone. You can also find [Screencap on Glama](https://glama.ai/mcp/servers/yahorbarkouski/screencap).
+
 ## How it works
 
 - **Smart capture: it captures when your screen settles.** Screencap takes a screenshot when you have stayed on a page for 10 seconds, when the screen stops changing for 10 seconds after a click or scroll or for 3 seconds after you type, and at least once a minute. It drops screenshots that repeat the one before; a 10-hour day takes about 100 MB of disk.
