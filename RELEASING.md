@@ -58,7 +58,7 @@ Both were carried out on 2026-10-16: v1.36.0 shipped the notice, the Electron co
 
 ## Updates
 
-Screencap updates itself with [Sparkle](https://sparkle-project.org) 2.10.0, a SwiftPM dependency embedded in `Contents/Frameworks` and signed by `scripts/build-app.sh`. The app reads `https://github.com/yahorbarkouski/screencap/releases/latest/download/appcast.xml`. GitHub serves that address from the latest published release, which excludes drafts and pre-releases, so an update reaches users only when you publish it.
+Screencap updates itself with [Sparkle](https://sparkle-project.org), a [SwiftPM dependency](Package.swift) embedded in `Contents/Frameworks` and signed by `scripts/build-app.sh`. The app reads `https://github.com/yahorbarkouski/screencap/releases/latest/download/appcast.xml`. GitHub serves that address from the latest published release, which excludes drafts and pre-releases, so an update reaches users only when you publish it.
 
 ```mermaid
 flowchart LR

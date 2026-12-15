@@ -6,11 +6,13 @@ Screencap is a lightweight, macOS-native activity memory for you and your agents
 
 ## Quickstart
 
-To install Screencap 2.2.3, run this in Terminal on a Mac with Apple Silicon and macOS 26 or later.
+To install the latest version of Screencap, run this in Terminal on a Mac with Apple Silicon and macOS 26 or later.
 
 ```bash
-curl -fL https://github.com/yahorbarkouski/screencap/releases/download/v2.2.3/Screencap-2.2.3.dmg -o ~/Downloads/Screencap-2.2.3.dmg &&
-  open ~/Downloads/Screencap-2.2.3.dmg
+tag=$(curl -fsSL https://api.github.com/repos/yahorbarkouski/screencap/releases/latest | plutil -extract tag_name raw -o - -) &&
+  dmg="Screencap-${tag#v}.dmg" &&
+  curl -fL "https://github.com/yahorbarkouski/screencap/releases/download/$tag/$dmg" -o "$HOME/Downloads/$dmg" &&
+  open "$HOME/Downloads/$dmg"
 ```
 
 1. Drag Screencap to Applications, open it and follow the [permission prompts](#install). Choose **Later** when asked for an OpenRouter key to try local search.
