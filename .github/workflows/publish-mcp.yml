@@ -1,0 +1,29 @@
+name: Publish to the MCP Registry
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.repository == 'yahorbarkouski/screencap' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify the publisher and the released bundle
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.31/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo "ad97f2a32da996c6844e8c3d2b93973a6b1970cb5353cf902c94f7283877c88f  publisher.tar.gz" | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json
+          curl -fsSL "$(jq -er '.packages[0].identifier' server.json)" -o bundle.mcpb
+          echo "$(jq -er '.packages[0].fileSha256' server.json)  bundle.mcpb" | sha256sum -c -
+      - name: Publish with the repository identity
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish --skip-existing server.json

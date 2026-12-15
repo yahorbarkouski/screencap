@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in Screencap behaved differently from what you expected.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use invented examples and leave out screenshots of real work, logs, keys and history files.
+        [Report security or privacy vulnerabilities privately](https://github.com/yahorbarkouski/screencap/security/advisories/new).
+  - type: input
+    id: versions
+    attributes:
+      label: Screencap and macOS versions
+      placeholder: Screencap 2.2.3 on macOS 26.1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include the relevant apps, settings or shortcuts.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true

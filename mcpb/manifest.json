@@ -1,0 +1,28 @@
+{
+  "manifest_version": "0.3",
+  "name": "screencap",
+  "display_name": "Screencap",
+  "version": "2.2.3",
+  "description": "Search your Mac’s screen history with the read-only server in Screencap.app.",
+  "long_description": "Requires Screencap in /Applications on an Apple Silicon Mac running macOS 26 or later. Open the app and enable Settings > Agents > Let agents read my history. Screenshots require separate consent. Your assistant may send results to its AI provider.",
+  "author": {
+    "name": "Yahor Barkouski",
+    "url": "https://github.com/yahorbarkouski"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yahorbarkouski/screencap"
+  },
+  "homepage": "https://github.com/yahorbarkouski/screencap",
+  "documentation": "https://github.com/yahorbarkouski/screencap/blob/main/docs/agents.md",
+  "license": "MIT",
+  "compatibility": { "platforms": ["darwin"] },
+  "server": {
+    "type": "binary",
+    "entry_point": "screencap.sh",
+    "mcp_config": {
+      "command": "/bin/sh",
+      "args": ["${__dirname}/screencap.sh"]
+    }
+  }
+}
